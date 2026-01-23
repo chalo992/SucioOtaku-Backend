@@ -1,5 +1,7 @@
 # 🧼 SucioOtaku – Backend
 
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Backend de **SucioOtaku**, una plataforma de juegos y trivia basada en anime.
 Soporta gestión de usuarios, animes, personajes, juegos interactivos y sistema
 de puntos con ranking global.
@@ -23,6 +25,9 @@ de puntos con ranking global.
 
 ### 🎮 Juego de Adivina por Pistas
 ![AdivinaPorPistas](./docs/screenshots/adivinaPorPistas.png)
+
+### 🎮 Juego de Pasapalabras
+![Pasapalabras](./docs/screenshots/pasapalabras.png)
 
 ---
 
@@ -115,9 +120,13 @@ go mod tidy
 go run main.go
 ```
 
-🔐 Variables de entorno
+---
 
-Ejemplo de .env:
+## 🔐 Variables de entorno
+
+Ejemplo de `.env`:
+
+```env
 DB_HOST=localhost
 DB_USER=TuUserDB
 DB_PASS=TuPasswordDB
@@ -133,5 +142,10 @@ EMAIL_PASSWORD=TuEmailPassword
 
 BASE_URL=http://localhost:8080
 ORIGIN_URL=origin_url
+```
 
+---
 
+## 📄 Licencia
+
+Este proyecto está bajo la licencia [MIT](LICENSE).
