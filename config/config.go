@@ -19,6 +19,7 @@ var SecretJWTKey string
 var MailSender model.MailSender
 var ConfigDB ConfigDataBase
 var Config_URL_Origin string
+var ServerHost string
 
 func ConfigServer() {
 	err := godotenv.Load(".env")
@@ -37,5 +38,6 @@ func ConfigServer() {
 	MailSender.Username = os.Getenv("EMAIL_USERNAME")
 	MailSender.Password = os.Getenv("EMAIL_PASSWORD")
 	Config_URL_Origin = os.Getenv("ORIGIN_URL")
+	ServerHost = os.Getenv("SERVER_HOST")
 
 }

@@ -27,5 +27,5 @@ func main() {
 
 	controller.StartCleanupRoutine()
 	router.Init(app)
-	app.Listen(":3000")
+	app.Listen(config.ServerHost)
 }
