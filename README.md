@@ -2,7 +2,7 @@
 
 Backend de **SucioOtaku**, una plataforma de juegos y trivia basada en anime.
 Soporta gestión de usuarios, animes, personajes, juegos interactivos y sistema
-de puntos con un rank.
+de puntos con ranking global.
 
 ---
 
@@ -15,14 +15,14 @@ de puntos con un rank.
 
 ## 🖼 Capturas de pantalla
 
-### 👤 dashboard de Usuario
-![Perfil](./docs/screenshots/dashboard.png)
+### 👤 Dashboard de Usuario
+![Dashboard](./docs/screenshots/dashboard.png)
 
 ### 🎮 Juego de Adivina el Anime
-![Trivia](./docs/screenshots/adivinaElAnime.png)
+![AdivinaElAnime](./docs/screenshots/adivinaElAnime.png)
 
 ### 🎮 Juego de Adivina por Pistas
-![Ranking](./docs/screenshots/adivinaPorPistas.png)
+![AdivinaPorPistas](./docs/screenshots/adivinaPorPistas.png)
 
 ---
 
@@ -31,11 +31,12 @@ de puntos con un rank.
 SucioOtaku es el backend de una plataforma relacionada con anime, diseñada para
 soportar funcionalidades como:
 
-- Gestión de usuarios
+- Gestión de usuarios y roles 
 - Altas de animes, personajes y categorías
 - Juegos de trivia (adivinar anime/personaje por imagen o pistas)
 - Sistema de puntos y estadísticas
 - Autenticación y autorización segura
+- Chat global para usuarios
 
 El backend se encarga de la **lógica del juego**, **persistencia de datos**,
 **validaciones**, **seguridad** y **comunicación con el frontend**.
@@ -55,8 +56,8 @@ El backend se encarga de la **lógica del juego**, **persistencia de datos**,
 - **CORS middleware**
 
 ### Base de datos
-- PostgreSQL (principal)
-- MySQL (compatible vía GORM)
+- PostgreSQL 
+
 
 ---
 
@@ -78,7 +79,7 @@ El backend se encarga de la **lógica del juego**, **persistencia de datos**,
 
 ```text
 ├── config/         # Configuración general
-├── controller/     # Controladores HTTP, lógica de negocio y comunicación con BD
+├── controller/     # Controladores HTTP
 ├── database/       # Conexión con la base de datos y migración de esquemas
 ├── imagenes/       # Imágenes de animes y personajes 
 ├── middleware/     # JWT, autenticación, seguridad
@@ -89,5 +90,48 @@ El backend se encarga de la **lógica del juego**, **persistencia de datos**,
 ├── main.go
 ├── go.mod
 └── go.sum
+```
+
+---
+
+> Este proyecto fue desarrollado y probado con Go 1.23.
+
+---
+
+## 🚀 Instalación y ejecución local
+
+### Requisitos
+- Go 1.23+
+- PostgreSQL
+- Git
+
+### Pasos
+
+```bash
+git clone https://github.com/tu-usuario/sucioOtaku-backend.git
+cd sucioOtaku-backend
+cp .env.example .env
+go mod tidy
+go run main.go
+```
+
+🔐 Variables de entorno
+
+Ejemplo de .env:
+DB_HOST=localhost
+DB_USER=TuUserDB
+DB_PASS=TuPasswordDB
+DB_NAME=TuDBName
+DB_PORT=5432
+
+JWT_SECRET=secret
+
+EMAIL_HOST=example@gmail.com
+EMAIL_PORT=587
+EMAIL_USERNAME=TuEmailName
+EMAIL_PASSWORD=TuEmailPassword
+
+BASE_URL=http://localhost:8080
+ORIGIN_URL=origin_url
 
 
