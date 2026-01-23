@@ -15,14 +15,14 @@ de puntos con un rank.
 
 ## 🖼 Capturas de pantalla
 
-### 🎮 Juego de Trivia
-![Trivia](./docs/screenshots/trivia.png)
+### 👤 dashboard de Usuario
+![Perfil](./docs/screenshots/dashboard.png)
 
-### 👤 Perfil de Usuario
-![Perfil](./docs/screenshots/profile.png)
+### 🎮 Juego de Adivina el Anime
+![Trivia](./docs/screenshots/adivinaElAnime.png)
 
-### 🏆 Ranking
-![Ranking](./docs/screenshots/ranking.png)
+### 🎮 Juego de Adivina por Pistas
+![Ranking](./docs/screenshots/adivinaPorPistas.png)
 
 ---
 
