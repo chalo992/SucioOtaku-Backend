@@ -133,6 +133,8 @@ DB_PASS=TuPasswordDB
 DB_NAME=TuDBName
 DB_PORT=5432
 
+SERVER_HOST=:8080
+
 JWT_SECRET=secret
 
 EMAIL_HOST=example@gmail.com
