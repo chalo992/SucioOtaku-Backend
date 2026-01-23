@@ -1,5 +1,7 @@
 # 🧼 SucioOtaku – Backend
 
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Backend de **SucioOtaku**, una plataforma de juegos y trivia basada en anime.
 Soporta gestión de usuarios, animes, personajes, juegos interactivos y sistema
 de puntos con ranking global.
@@ -146,4 +148,4 @@ ORIGIN_URL=origin_url
 
 ## 📄 Licencia
 
-Este proyecto está bajo la licencia **MIT**.
+Este proyecto está bajo la licencia [MIT](LICENSE).
