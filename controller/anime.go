@@ -494,51 +494,6 @@ func UpdateAnime(c *fiber.Ctx) error {
 	})
 }
 
-/*
-func modificarImagenes(c *fiber.Ctx, anime model.Anime) (model.Anime, error) {
-	file1, err := c.FormFile("imagen1url")
-	if err != nil {
-		return anime, err
-	}
-
-	file2, err := c.FormFile("imagen2url")
-	if err != nil {
-		return anime, err
-	}
-
-	if !eliminarImagenesAnime(anime) {
-		return anime, err
-	}
-
-	// Ruta base donde se guardarán las imágenes
-	baseDir := "./imagenes/imagenes_Animes/"
-
-	// Generar nombres únicos para las imágenes
-	image1Name := fmt.Sprintf("%s_%s", time.Now().Format("20060102150405"), file1.Filename)
-	image2Name := fmt.Sprintf("%s_%s", time.Now().Format("20060102150405"), file2.Filename)
-
-	// Rutas completas para guardar las imágenes
-	image1Path := fmt.Sprintf("%s%s", baseDir, image1Name)
-	image2Path := fmt.Sprintf("%s%s", baseDir, image2Name)
-
-	// Guardar la primera imagen
-	if err := c.SaveFile(file1, image1Path); err != nil {
-		return anime, err
-	}
-
-	// Guardar la segunda imagen
-	if err := c.SaveFile(file2, image2Path); err != nil {
-		return anime, err
-	}
-
-	anime.Imagen1URL = image1Path
-	anime.Imagen2URL = image2Path
-
-	return anime, nil
-
-}
-*/
-
 func eliminarImagen(imagePath string) bool {
 	if err := os.Remove(imagePath); err != nil {
 		fmt.Println("Error al eliminar imagen:", err)

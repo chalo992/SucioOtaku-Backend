@@ -81,15 +81,6 @@ func Login(c *fiber.Ctx) error {
 		}
 	}
 
-	/*
-		if user.Rol == "player" {
-			return c.Status(fiber.StatusUnauthorized).JSON(fiber.Map{
-				"status":  "error",
-				"message": "La plataforma estará disponible próximamente",
-			})
-		}
-	*/
-
 	// Validar la contraseña
 	if !CheckComparePassword(user.Password, loginInput.Password) {
 		return c.Status(fiber.StatusUnauthorized).JSON(fiber.Map{
@@ -108,19 +99,6 @@ func Login(c *fiber.Ctx) error {
 			"message": "Error interno",
 		})
 	}
-
-	/*
-		// Creamos la cookie
-		cookie := new(fiber.Cookie)
-		cookie.Name = "token"                           // nombre de la cookie
-		cookie.Value = t                                // valor (el token)
-		cookie.Expires = time.Now().Add(72 * time.Hour) // expiración
-		cookie.HTTPOnly = true                          // no accesible por JavaScript (más seguro)
-		cookie.Secure = false                           // solo se envía por HTTPS
-		cookie.SameSite = "Lax"                         // protección CSRF básica
-
-		c.Cookie(cookie)
-	*/
 
 	return c.Status(fiber.StatusOK).JSON(fiber.Map{
 		"status":   "success",
